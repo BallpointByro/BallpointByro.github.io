@@ -1,5 +1,19 @@
+@keyframes wave {
+  0%, 100% {
+    transform: rotate(0)
+  }
+
+  20%, 60% {
+    transform: rotate(-25deg)
+  }
+
+  40%, 80% {
+    transform: rotate(10deg)
+  }
+}
+
 * {
-    box-sizing: border-box;
+    text-align: center;
 }
 
 :root {
@@ -16,68 +30,51 @@ body {
     line-height: 1.6;
 }
 
-header,
-footer {
-    text-align: center;
+
+a#github {
+  z-index: 1000
+}
+
+svg#github {
+  fill: #000;
+  color: #fff;
+  position: absolute;
+  top: 0;
+  border: 0;
+  right: 0;
+  z-index: 1000
+}
+
+svg#github:hover .octo-arm {
+  animation: wave 560ms ease-in-out
+}
+
+.octo-arm {
+    transform-box: view-box;
+    transform-origin: 130px 106px;
 }
 
 header {
-    padding: 32px 0 18px;
+    padding: 8px 0px;
+    background-color: #251542;
 }
 
-h1,
-h2,
-h3 {
-    color: #ececf6;
+#about-me {
+    margin: 8% 0px;
+    padding: 8px 0px;
+    background-color: #251542;
 }
 
-main {
-    display: flex;
-    flex-direction: column;
-    gap: 28px;
-}
-
-section,
-.jeremy {
-    background-color: #261645;
-    border-radius: 12px;
-    padding: 24px;
-}
-
-.intro {
-    text-align: center;
-}
-
-.intro img {
-    display: block;
-    margin: 0 auto 8px;
-}
-
-img {
-    max-width: 100%;
-}
-
-ul {
-    padding-left: 24px;
-}
-
-code {
-    color: #f2eafa;
-}
-
-a {
-    color: #a9a9ff;
-}
-
-.jeremy {
-    text-align: center;
-}
-
-.bye {
-    text-align: center;
-    font-size: 1.25rem;
+#my-projects {
+    li {
+        text-align: left;
+    }
+    margin: 8% 0px;
+    padding: 8px 0px;
+    background-color: #251542;
 }
 
 footer {
-    padding: 32px 0;
+    padding: 32px 0px;
+    background-color: #251542;
 }
