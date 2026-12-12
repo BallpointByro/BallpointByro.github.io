@@ -25,7 +25,11 @@ body {
     max-width: 900px;
     margin: 0 auto;
     padding: 0 24px;
-    background-color: #1E1136;
+    background-image: url("assets/background.gif");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
     color: #c8c8df;
     line-height: 1.6;
 }
