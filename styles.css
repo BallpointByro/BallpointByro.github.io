@@ -36,7 +36,7 @@ body {
 
 
 a#github {
-  z-index: 1000
+  z-index: 1000;
 }
 
 svg#github {
@@ -59,20 +59,37 @@ svg#github:hover .octo-arm {
 }
 
 header {
+    max-width: 1000px;
     padding: 8px 0px;
-    background-color: #251542;
+    position: sticky;
+    top: 0;
+    background-color: #2e1a52;
 }
 
 #about-me {
     margin: 8% 0px;
     padding: 8px 0px;
     background-color: #251542;
+
+    p {
+        margin: 0px 8%;
+    }
+
+    li {
+        text-align: left;
+    }
 }
 
 #my-projects {
     li {
         text-align: left;
     }
+    margin: 8% 0px;
+    padding: 8px 0px;
+    background-color: #251542;
+}
+
+#contact-me {
     margin: 8% 0px;
     padding: 8px 0px;
     background-color: #251542;
